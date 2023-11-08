@@ -1,0 +1,25 @@
+{
+  "name": "code-gen-prompt-creator",
+  "version": "0.0.0",
+  "description": "Code Generation Prompt Creator helps you create prompts for code generation.",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint .",
+    "compile": "tsc",
+    "prepare": "npm run compile",
+    "pretest": "npm run compile",
+    "posttest": "npm run lint"
+  },
+  "author": "Jay Aljelo Saez Ting",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "@types/node": "20.8.2",
+    "eslint": "^8.53.0",
+    "gts": "^5.2.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "~5.2.0"
+  }
+}
