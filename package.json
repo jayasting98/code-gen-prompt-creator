@@ -4,11 +4,19 @@
   "description": "Code Generation Prompt Creator helps you create prompts for code generation.",
   "main": "src/index.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint .",
+    "compile": "tsc",
+    "prepare": "npm run compile",
+    "pretest": "npm run compile",
+    "posttest": "npm run lint"
   },
   "author": "Jay Aljelo Saez Ting",
   "license": "UNLICENSED",
   "devDependencies": {
-    "typescript": "^5.2.2"
+    "@types/node": "20.8.2",
+    "eslint": "^8.53.0",
+    "gts": "^5.2.0",
+    "typescript": "~5.2.0"
   }
 }
