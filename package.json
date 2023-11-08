@@ -1,0 +1,11 @@
+{
+  "name": "code-gen-prompt-creator",
+  "version": "0.0.0",
+  "description": "Code Generation Prompt Creator helps you create prompts for code generation.",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jay Aljelo Saez Ting",
+  "license": "UNLICENSED"
+}
